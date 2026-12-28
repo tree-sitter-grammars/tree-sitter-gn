@@ -31,7 +31,7 @@ bool tree_sitter_gn_external_scanner_scan(void *payload, TSLexer *lexer, const b
                 case '$':
                     lexer->mark_end(lexer);
                     advance(lexer);
-                    if (lexer->lookahead == '{' || isalpha(lexer->lookahead) || lexer->lookahead == '_') {
+                    if (lexer->lookahead == '{' || (lexer->lookahead < 128 && isalpha(lexer->lookahead)) || lexer->lookahead == '_') {
                         lexer->result_symbol = STRING_CONTENT;
                         return did_advance;
                     }
