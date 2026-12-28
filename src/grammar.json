@@ -1,4 +1,5 @@
 {
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/grammar.schema.json",
   "name": "gn",
   "word": "identifier",
   "rules": {
@@ -902,6 +903,6 @@
   "supertypes": [
     "statement",
     "expression"
-  ]
+  ],
+  "reserved": {}
 }
-
